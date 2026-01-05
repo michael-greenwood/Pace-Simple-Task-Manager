@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="230 70 260 260">
+  <style>
+    .circle-black-stroke {
+      stroke: rgb(0, 0, 0);
+      stroke-width: 8px;
+      fill: none;
+    }
+    .circle-black-stroke-white-fill {
+      fill: rgb(255, 255, 255);
+      stroke: rgb(0, 0, 0);
+      stroke-width: 16px;
+    }
+    .line-black-stroke {
+      fill: rgb(216, 216, 216);
+      stroke: rgb(0, 0, 0);
+      stroke-width: 8px;
+      stroke-linecap: round;
+    }
+  </style>
+
+  <!-- background rectangle -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="pupilGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgb(0,0,0);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgb(50,50,50);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <!-- Main Circle with Glow Effect -->
+  <circle class="circle-black-stroke-white-fill" cx="360" cy="200" r="120" filter="url(#glow)"/>
+  
+  <!-- Inner Circle (Pupil) with Gradient -->
+  <circle cx="360" cy="200" r="40"  />
+
+  <!-- Small Circles Group -->
+  <g class="small-circles">
+    <circle class="circle-black-stroke" cx="360" cy="120" r="5"/>
+    <circle class="circle-black-stroke" cx="360" cy="280" r="5"/>
+    <circle class="circle-black-stroke" cx="440" cy="200" r="5"/>
+    <circle class="circle-black-stroke" cx="280" cy="200" r="5"/>
+    <circle class="circle-black-stroke" cx="416.6" cy="256.56" r="5"/>
+    <circle class="circle-black-stroke" cx="303.4" cy="143.4" r="5"/>
+    <circle class="circle-black-stroke" cx="416.6" cy="143.4" r="5"/>
+    <circle class="circle-black-stroke" cx="303.4" cy="256.6" r="5"/>
+  </g>
+
+  
+  <!-- Inner Lines Group -->
+  <g class="inner-lines">
+    <line class="line-black-stroke" x1="284.947" y1="199.76" x2="319.062" y2="199.494"/>
+    <line class="line-black-stroke" x1="307.335" y1="146.722" x2="330.789" y2="170.443"/>
+    <line class="line-black-stroke" x1="359.84" y1="124.867" x2="359.84" y2="158.715"/>
+    <line class="line-black-stroke" x1="412.612" y1="146.189" x2="387.292" y2="169.643"/>
+    <line class="line-black-stroke" x1="434.467" y1="200.56" x2="399.552" y2="201.093"/>
+    <line class="line-black-stroke" x1="412.079" y1="252.532" x2="387.559" y2="227.745"/>
+    <line class="line-black-stroke" x1="359.84" y1="274.92" x2="360.373" y2="239.206"/>
+    <line class="line-black-stroke" x1="307.068" y1="251.999" x2="331.055" y2="227.479"/>
+  </g>
+  
+</svg>
+
+

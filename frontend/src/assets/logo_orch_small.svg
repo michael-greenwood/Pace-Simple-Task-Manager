@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 50 652 300">
+  <style>
+    .circle-black-stroke {
+      stroke: rgb(0, 0, 0);
+      stroke-width: 4px;
+      fill: none;
+    }
+    .circle-black-stroke-white-fill {
+      fill: rgb(255, 255, 255);
+      stroke: rgb(0, 0, 0);
+      stroke-width: 8px;
+    }
+    .line-black-stroke {
+      fill: rgb(216, 216, 216);
+      stroke: rgb(0, 0, 0);
+      stroke-width: 4px;
+      stroke-linecap: round;
+    }
+  </style>
+  
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="pupilGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgb(0,0,0);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgb(50,50,50);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Main Circle with Glow Effect -->
+  <circle class="circle-black-stroke-white-fill" cx="360" cy="200" r="120" filter="url(#glow)"/>
+  
+  <!-- Inner Circle (Pupil) with Gradient -->
+  <circle cx="360" cy="200" r="40"  />
+
+  <!-- Small Circles Group -->
+  <g class="small-circles">
+    <circle class="circle-black-stroke" cx="360" cy="120" r="5"/>
+    <circle class="circle-black-stroke" cx="360" cy="280" r="5"/>
+    <circle class="circle-black-stroke" cx="440" cy="200" r="5"/>
+    <circle class="circle-black-stroke" cx="280" cy="200" r="5"/>
+    <circle class="circle-black-stroke" cx="416.6" cy="256.56" r="5"/>
+    <circle class="circle-black-stroke" cx="303.4" cy="143.4" r="5"/>
+    <circle class="circle-black-stroke" cx="416.6" cy="143.4" r="5"/>
+    <circle class="circle-black-stroke" cx="303.4" cy="256.6" r="5"/>
+  </g>
+
+  <!-- Left Circles Group -->
+  <g class="left-circles">
+    <circle class="circle-black-stroke" cx="75" cy="60" r="7"/>
+    <circle class="circle-black-stroke" cx="115" cy="60" r="7"/>
+    <circle class="circle-black-stroke" cx="75" cy="340" r="7"/>
+  </g>
+
+  <!-- Right Circles Group -->
+  <g class="right-circles">
+    <circle class="circle-black-stroke" cx="637" cy="140" r="7"/>
+    <circle class="circle-black-stroke" cx="637" cy="200" r="7"/>
+    <circle class="circle-black-stroke" cx="637" cy="260" r="7"/>
+  </g>
+  
+  <!-- Inner Lines Group -->
+  <g class="inner-lines">
+    <line class="line-black-stroke" x1="284.947" y1="199.76" x2="319.062" y2="199.494"/>
+    <line class="line-black-stroke" x1="307.335" y1="146.722" x2="330.789" y2="170.443"/>
+    <line class="line-black-stroke" x1="359.84" y1="124.867" x2="359.84" y2="158.715"/>
+    <line class="line-black-stroke" x1="412.612" y1="146.189" x2="387.292" y2="169.643"/>
+    <line class="line-black-stroke" x1="434.467" y1="200.56" x2="399.552" y2="201.093"/>
+    <line class="line-black-stroke" x1="412.079" y1="252.532" x2="387.559" y2="227.745"/>
+    <line class="line-black-stroke" x1="359.84" y1="274.92" x2="360.373" y2="239.206"/>
+    <line class="line-black-stroke" x1="307.068" y1="251.999" x2="331.055" y2="227.479"/>
+  </g>
+  
+  <!-- Lines Group -->
+  <g class="lines">
+    <line class="line-black-stroke" x1="630" y1="140" x2="463" y2="140"/>
+    <line class="line-black-stroke" x1="630" y1="200" x2="481" y2="200"/>
+    <line class="line-black-stroke" x1="630" y1="260" x2="463" y2="260"/>
+    <line class="line-black-stroke" x1="239" y1="224" x2="5" y2="224"/>
+  </g>
+  
+  <!-- Polylines Group -->
+  <g class="polylines">
+    <polyline class="circle-black-stroke" points="75 65 76 176 240 176"/>
+    <polyline class="circle-black-stroke" points="75 335 76 272 262 272"/>
+    <polyline class="circle-black-stroke" points="115 65 115 128 261 128"/>
+  </g>
+</svg>
+
+
